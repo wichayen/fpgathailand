@@ -385,7 +385,7 @@
                 <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4">
                     <div>
                         <span class="section-tag-pill"><i class="bi bi-award"></i> Featured Hardware Work</span>
-                        <h2 class="text-white mt-2 mb-1" style="font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 800;">
+                        <h2 class="text-dark mt-2 mb-1" style="font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 800;">
                             ผลงานเด่นและการทดลองจริง
                         </h2>
                         <p class="text-secondary mb-0">โครงงานวิศวกรรมฮาร์ดแวร์และแล็บบันทึกการพัฒนาจากบอร์ดจริง</p>
@@ -398,73 +398,73 @@
                 </div>
 
                 <div class="row g-4">
-                    <!-- Project 1: ARIES Board -->
+                    <!-- Project 1: PYNQ-Z2 FM SDR Receiver -->
+                    <div class="col-lg-4">
+                        <a class="project-card-modern" href="pynq_z2_fm_receiver.html">
+                            <div class="project-img-holder">
+                                <img src="pynq_z2_fm_receiver_files/sdr_dma_timing_diagram.svg" alt="PYNQ-Z2 FM SDR Receiver DMA Pipeline">
+                                <span class="project-category-badge"><i class="bi bi-broadcast me-1"></i> SDR / DSP / Linux</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">PYNQ-Z2 FM SDR Receiver: วิทยุ FM Real-time Audio + Spectrum</h3>
+                                <p class="project-summary">
+                                    สร้างเครื่องรับวิทยุ FM บนบอร์ด PYNQ-Z2 เต็มระบบ ตั้งแต่รับสัญญาณ RTL-SDR ผ่าน USB, พัฒนา Kernel Driver (sdr_dma) ยิง DMA เข้า FPGA DSP Pipeline ออกหูฟัง ADAU1761 แบบ Real-time พร้อมจอ Spectrum &amp; Waterfall 60 FPS ผ่าน HDMI
+                                </p>
+                                <div class="project-tech-pills">
+                                    <span class="project-pill">RTL-SDR</span>
+                                    <span class="project-pill">AXI DMA Driver</span>
+                                    <span class="project-pill">FPGA DSP</span>
+                                    <span class="project-pill">HDMI Framebuffer</span>
+                                </div>
+                                <span class="project-read-link">
+                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Project 2: AI Debug with SPM -->
+                    <div class="col-lg-4">
+                        <a class="project-card-modern" href="AI_debug_with_SPM.html">
+                            <div class="project-img-holder">
+                                <img src="AI_debug_with_SPM_files/image06.jpg" alt="AI Agent Debugging PYNQ-Z2 via Serial Port MCP and SPM">
+                                <span class="project-category-badge"><i class="bi bi-robot me-1"></i> AI Agent / Debug</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">AI Debug with SPM: ดีบักฮาร์ดแวร์ PYNQ-Z2 ด้วย AI Agent ผ่าน MCP</h3>
+                                <p class="project-summary">
+                                    ทดลองเชื่อมต่อ AI Agent เข้าสู่ Serial Console ของบอร์ด PYNQ-Z2 โดยตรงผ่าน Serial Port MCP พร้อมใช้ Serial Port Monitor ดักวิเคราะห์การเช็ก Interrupt ของ VDMA และการเขียนโค้ด C เรนเดอร์แอนิเมชัน 60 FPS ออกจอ HDMI
+                                </p>
+                                <div class="project-tech-pills">
+                                    <span class="project-pill">Serial Port MCP</span>
+                                    <span class="project-pill">AI Agent</span>
+                                    <span class="project-pill">PYNQ-Z2</span>
+                                    <span class="project-pill">HDMI 60 FPS</span>
+                                </div>
+                                <span class="project-read-link">
+                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Project 3: ARIES PCI Board -->
                     <div class="col-lg-4">
                         <a class="project-card-modern" href="AriesBoard_ep4.html">
                             <div class="project-img-holder">
-                                <img src="AriesBoard_ep1_files/image001.jpg" alt="ARIES FPGA PCI Board">
-                                <span class="project-category-badge"><i class="bi bi-pci-card me-1"></i> PCIe / Driver</span>
+                                <img src="AriesBoard_ep2_files/image001.jpg" alt="ARIES FPGA PCI Board">
+                                <span class="project-category-badge"><i class="bi bi-pci-card me-1"></i> PCI Bus / Driver</span>
                             </div>
                             <div class="project-body">
                                 <h3 class="project-title">การพัฒนาบอร์ด ARIES PCI และ Linux Kernel Driver</h3>
                                 <p class="project-summary">
-                                    บันทึกการทำงานกับบอร์ด FPGA PCI card ตั้งแต่การออกแบบโครงสร้างบัส การเชื่อมต่อฮาร์ดแวร์ ไปจนถึงการเขียน Linux Character Device Driver เพื่อรับส่งข้อมูลความเร็วสูง
+                                    บันทึกการทำงานกับบอร์ด FPGA PCI Card ที่ออกแบบขึ้นเอง ตั้งแต่โครงสร้างฮาร์ดแวร์ Memory Map, การติดต่อผ่าน PCI Bus ไปจนถึงการเขียน Linux Character Device Driver (.ko) เพื่อควบคุม Digital I/O, ADC และ DAC
                                 </p>
                                 <div class="project-tech-pills">
-                                    <span class="project-pill">PCIe Bus</span>
+                                    <span class="project-pill">PCI Bus</span>
                                     <span class="project-pill">Linux Kernel</span>
                                     <span class="project-pill">C Driver</span>
-                                    <span class="project-pill">FPGA Logic</span>
-                                </div>
-                                <span class="project-read-link">
-                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
-                                </span>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- Project 2: PYNQ-Z2 AI DPU -->
-                    <div class="col-lg-4">
-                        <a class="project-card-modern" href="pynq-z2-ai_th.html">
-                            <div class="project-img-holder">
-                                <img src="pynq-z2-ai_th_files/image_172.png" alt="PYNQ-Z2 AI DPU Accelerator">
-                                <span class="project-category-badge"><i class="bi bi-robot me-1"></i> Edge AI / DPU</span>
-                            </div>
-                            <div class="project-body">
-                                <h3 class="project-title">PYNQ-Z2 กับสถาปัตยกรรม Xilinx DPU Hardware</h3>
-                                <p class="project-summary">
-                                    การทดลองนำ Deep Learning Processing Unit (DPU) IP ไป Build ลงบนบอร์ด Zynq-7000 และเชื่อมต่อ AI Pipeline เข้ากับ Python Overlay เพื่อรัน Object Detection แบบ Real-time
-                                </p>
-                                <div class="project-tech-pills">
-                                    <span class="project-pill">Xilinx DPU</span>
-                                    <span class="project-pill">Zynq-7000</span>
-                                    <span class="project-pill">PYNQ</span>
-                                    <span class="project-pill">Vitis AI</span>
-                                </div>
-                                <span class="project-read-link">
-                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
-                                </span>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- Project 3: EZUSB + FPGA -->
-                    <div class="col-lg-4">
-                        <a class="project-card-modern" href="EZUSB_FPGA.html">
-                            <div class="project-img-holder">
-                                <img src="EZUSB_FPGA_files/ezusb3.jpg" alt="EZUSB CY7C68013 FPGA Validation">
-                                <span class="project-category-badge"><i class="bi bi-usb-symbol me-1"></i> USB Interface</span>
-                            </div>
-                            <div class="project-body">
-                                <h3 class="project-title">การเชื่อมต่อ EZUSB CY7C68013 ร่วมกับ FPGA</h3>
-                                <p class="project-summary">
-                                    การออกแบบระบบถ่ายโอนข้อมูลความเร็วสูงผ่าน Cypress FX2 Slave FIFO Mode เข้าสู่ FPGA Logic พร้อมการวัดรูปคลื่นสัญญาณและการแก้ปัญหา Signal Integrity
-                                </p>
-                                <div class="project-tech-pills">
-                                    <span class="project-pill">CY7C68013</span>
-                                    <span class="project-pill">USB 2.0 HighSpeed</span>
-                                    <span class="project-pill">Slave FIFO</span>
-                                    <span class="project-pill">Waveform Debug</span>
+                                    <span class="project-pill">Custom FPGA PCB</span>
                                 </div>
                                 <span class="project-read-link">
                                     อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
