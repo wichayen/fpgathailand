@@ -1,230 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AI_hardware.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AI_hardware.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep1.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep1.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep2.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep2.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep3.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep3.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep4.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep4.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep5.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep5.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/EZUSB_FPGA.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/EZUSB_FPGA.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/GeminiBoard_Beaglebone_Frambuffer.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/GeminiBoard_Beaglebone_Frambuffer.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/Sigasi.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/Sigasi.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/UVVM.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/UVVM.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/</loc>
-<lastmod>2026-11-04T15:30:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/</loc>
+  <lastmod>2026-11-04T15:30:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/index.html</loc>
-<lastmod>2026-11-04T15:30:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq-z2-ai_th.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq-z2-ai_th.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq-z2-hls_th.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq-z2-hls_th.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq-z2-modelsim_th.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq-z2-modelsim_th.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq-z2-vivado_th.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq-z2-vivado_th.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvgl_ep1.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvgl_ep1.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvgl_ep2.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvgl_ep2.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvlg_special_ep.html</loc>
+  <lastmod>2026-03-20T08:51:32+00:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvlg_special_ep.html</loc>
-<lastmod>2026-03-20T08:51:32+00:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/Pynq_z2_FM_Radio.html</loc>
+  <lastmod>2026-10-23T10:32:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/Pynq_z2_FM_Radio.html</loc>
-<lastmod>2026-10-23T10:32:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/index_th.html</loc>
+  <lastmod>2026-09-19T17:45:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/index_th.html</loc>
-<lastmod>2026-09-19T17:45:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/index_en.html</loc>
+  <lastmod>2026-09-07T07:42:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/index_en.html</loc>
-<lastmod>2026-09-07T07:42:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AI_hardware_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AI_hardware_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep1_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep1_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep2_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep2_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep3_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep3_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep4_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep4_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep5_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AriesBoard_ep5_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/EZUSB_FPGA_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/EZUSB_FPGA_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/GeminiBoard_Beaglebone_Frambuffer_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/GeminiBoard_Beaglebone_Frambuffer_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/Sigasi_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/Sigasi_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/UVVM_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/UVVM_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq-z2-ai_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq-z2-ai_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq-z2-hls_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq-z2-hls_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq-z2-modelsim_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq-z2-modelsim_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq-z2-vivado_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq-z2-vivado_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvgl_ep1_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvgl_ep1_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvgl_ep2_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvgl_ep2_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvlg_special_ep_en.html</loc>
+  <lastmod>2026-07-31T10:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_lvlg_special_ep_en.html</loc>
-<lastmod>2026-07-31T10:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/Pynq_z2_FM_Radio_en.html</loc>
+  <lastmod>2026-10-23T10:32:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/Pynq_z2_FM_Radio_en.html</loc>
-<lastmod>2026-10-23T10:32:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter1-introduction-to-fpga.html</loc>
+  <lastmod>2026-08-29T08:21:34+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter1-introduction-to-fpga.html</loc>
-<lastmod>2026-08-29T08:21:34+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter2-fundamental-of-digital-logic.html</loc>
+  <lastmod>2026-08-29T08:21:34+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter2-fundamental-of-digital-logic.html</loc>
-<lastmod>2026-08-29T08:21:34+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter3-basic-vhdl.html</loc>
+  <lastmod>2026-08-29T08:21:34+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter3-basic-vhdl.html</loc>
-<lastmod>2026-08-29T08:21:34+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter4-coding-tools.html</loc>
+  <lastmod>2026-09-05T14:42:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter4-coding-tools.html</loc>
-<lastmod>2026-09-05T14:42:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter5-basic-simulation.html</loc>
+  <lastmod>2026-09-07T07:31:14+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter5-basic-simulation.html</loc>
-<lastmod>2026-09-07T07:31:14+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter6-socfpga-1.html</loc>
+  <lastmod>2026-12-05T00:00:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter-sp1.html</loc>
-<lastmod>2026-10-23T10:32:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/coursecontent/chapter-sp1.html</loc>
+  <lastmod>2026-10-23T10:32:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/vhdl_code_coverage.html</loc>
-<lastmod>2026-09-18T14:00:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/vhdl_code_coverage.html</loc>
+  <lastmod>2026-09-18T14:00:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/fir_filter_by_fpga.html</loc>
-<lastmod>2026-09-18T14:00:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/fir_filter_by_fpga.html</loc>
+  <lastmod>2026-09-18T14:00:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/mini2440_th.html</loc>
-<lastmod>2026-09-19T17:45:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/mini2440_th.html</loc>
+  <lastmod>2026-09-19T17:45:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_video.html</loc>
-<lastmod>2026-11-04T15:20:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_video.html</loc>
+  <lastmod>2026-11-04T15:20:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AI_debug_with_SPM.html</loc>
-<lastmod>2026-11-08T09:30:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AI_debug_with_SPM.html</loc>
+  <lastmod>2026-11-08T09:30:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/AI_debug_with_SPM_en.html</loc>
-<lastmod>2026-11-08T09:30:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/AI_debug_with_SPM_en.html</loc>
+  <lastmod>2026-11-08T09:30:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_video_en.html</loc>
-<lastmod>2026-11-15T10:30:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_video_en.html</loc>
+  <lastmod>2026-11-15T10:30:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/mini2440_en.html</loc>
-<lastmod>2026-11-15T10:30:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/mini2440_en.html</loc>
+  <lastmod>2026-11-15T10:30:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/fir_filter_by_fpga_en.html</loc>
-<lastmod>2026-11-15T10:30:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/fir_filter_by_fpga_en.html</loc>
+  <lastmod>2026-11-15T10:30:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/vhdl_code_coverage_en.html</loc>
-<lastmod>2026-11-15T10:30:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/vhdl_code_coverage_en.html</loc>
+  <lastmod>2026-11-15T10:30:00+07:00</lastmod>
 </url>
 <url>
-<loc>https://wichayen.github.io/fpgathailand/pynq_z2_fm_receiver.html</loc>
-<lastmod>2026-11-27T08:00:00+07:00</lastmod>
+  <loc>https://wichayen.github.io/fpgathailand/pynq_z2_fm_receiver.html</loc>
+  <lastmod>2026-11-27T08:00:00+07:00</lastmod>
 </url>
 </urlset>
