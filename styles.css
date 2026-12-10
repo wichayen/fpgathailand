@@ -1833,6 +1833,8 @@ pre code,
     padding: 0.4rem 2rem 0.4rem 0.75rem;
     cursor: pointer;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    white-space: nowrap;
+    min-width: 155px;
 }
 
 .tech-sort-select:focus {
@@ -2001,4 +2003,106 @@ pre code,
 .resource-card-modern:hover .resource-visit-btn {
     color: #0369a1;
     gap: 0.55rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn .bi {
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Mobile Layout & Alignment Polish */
+@media (max-width: 991.98px) {
+    .site-nav .navbar-collapse {
+        padding-top: 0.65rem;
+        padding-bottom: 0.5rem;
+    }
+
+    .site-nav .nav-link {
+        padding: 0.55rem 0.75rem !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hero-tech {
+        padding: 2.5rem 0 3.25rem;
+    }
+
+    .hero-tech .row {
+        --bs-gutter-y: 2rem;
+    }
+
+    .hero-cta-group {
+        width: 100%;
+    }
+
+    .hero-cta-group .btn {
+        width: 100%;
+        font-size: 0.96rem;
+        padding: 0.7rem 1rem;
+        white-space: nowrap;
+    }
+
+    .hero-official-url {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-metric-row {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem 1.25rem;
+        margin-top: 1.75rem;
+        padding-top: 1.5rem;
+    }
+
+    .section-projects,
+    .section-course,
+    .section-knowledge,
+    .section-resources,
+    .section-contact-tech {
+        padding: 3.5rem 0;
+    }
+
+    .course-curriculum-grid,
+    .resources-grid-modern {
+        grid-template-columns: 1fr;
+    }
+
+    .tech-search-input {
+        font-size: 0.88rem;
+    }
+
+    .resource-card-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.85rem;
+    }
+
+    .contact-tech-box {
+        padding: 1.75rem 1.25rem;
+    }
+
+    .contact-btn-tech {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .contact-secondary-row {
+        width: 100%;
+    }
+
+    .contact-secondary-row .contact-btn-tech {
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+    }
 }
