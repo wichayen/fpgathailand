@@ -99,9 +99,10 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
-                    <li class="nav-item"><a class="nav-link" href="#course"><i class="bi bi-mortarboard me-1"></i>คอร์สเรียน</a></li>
                     <li class="nav-item"><a class="nav-link" href="#work">ผลงานเด่น</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#course"><i class="bi bi-mortarboard me-1"></i>คอร์สเรียน</a></li>
                     <li class="nav-item"><a class="nav-link" href="#articles">บทความและแล็บ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#resources">เว็บแนะนำ</a></li>
                     <li class="nav-item"><a class="nav-link" href="#about-faq">FAQ</a></li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBoards" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -177,6 +178,9 @@
                         </a>
                         <a class="btn btn-outline-light btn-lg px-4" href="#articles">
                             <i class="bi bi-journal-code me-2"></i>อ่านบทความและแล็บ
+                        </a>
+                        <a class="btn btn-outline-light btn-lg px-4" href="#resources">
+                            <i class="bi bi-bookmark-star me-2"></i>แนะนำเว็บไซต์สำหรับความรู้ FPGA
                         </a>
                     </div>
                     <div class="hero-metric-row">
@@ -261,6 +265,103 @@
     </div>
 
     <main>
+        <!-- Featured Projects Section -->
+        <section class="section-projects" id="work">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4">
+                    <div>
+                        <span class="section-tag-pill"><i class="bi bi-award"></i> Featured Hardware Work</span>
+                        <h2 class="text-dark mt-2 mb-1" style="font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 800;">
+                            ผลงานเด่นและการทดลองจริง
+                        </h2>
+                        <p class="text-secondary mb-0">โครงงานวิศวกรรมฮาร์ดแวร์และแล็บบันทึกการพัฒนาจากบอร์ดจริง</p>
+                    </div>
+                    <div class="mt-3 mt-md-0">
+                        <a href="#articles" class="btn btn-outline-info btn-sm px-3">
+                            ดูบทความทั้งหมด (24 บทความ) <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Project 1: PYNQ-Z2 FM SDR Receiver -->
+                    <div class="col-lg-4">
+                        <a class="project-card-modern" href="pynq_z2_fm_receiver.html">
+                            <div class="project-img-holder">
+                                <img src="pynq_z2_fm_receiver_files/sdr_dma_timing_diagram.svg" alt="PYNQ-Z2 FM SDR Receiver DMA Pipeline">
+                                <span class="project-category-badge"><i class="bi bi-broadcast me-1"></i> SDR / DSP / Linux</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">PYNQ-Z2 FM SDR Receiver: วิทยุ FM Real-time Audio + Spectrum</h3>
+                                <p class="project-summary">
+                                    สร้างเครื่องรับวิทยุ FM บนบอร์ด PYNQ-Z2 เต็มระบบ ตั้งแต่รับสัญญาณ RTL-SDR ผ่าน USB, พัฒนา Kernel Driver (sdr_dma) ยิง DMA เข้า FPGA DSP Pipeline ออกหูฟัง ADAU1761 แบบ Real-time พร้อมจอ Spectrum &amp; Waterfall 60 FPS ผ่าน HDMI
+                                </p>
+                                <div class="project-tech-pills">
+                                    <span class="project-pill">RTL-SDR</span>
+                                    <span class="project-pill">AXI DMA Driver</span>
+                                    <span class="project-pill">FPGA DSP</span>
+                                    <span class="project-pill">HDMI Framebuffer</span>
+                                </div>
+                                <span class="project-read-link">
+                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Project 2: AI Debug with SPM -->
+                    <div class="col-lg-4">
+                        <a class="project-card-modern" href="AI_debug_with_SPM.html">
+                            <div class="project-img-holder">
+                                <img src="AI_debug_with_SPM_files/image06.jpg" alt="AI Agent Debugging PYNQ-Z2 via Serial Port MCP and SPM">
+                                <span class="project-category-badge"><i class="bi bi-robot me-1"></i> AI Agent / Debug</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">AI Debug with SPM: ดีบักฮาร์ดแวร์ PYNQ-Z2 ด้วย AI Agent ผ่าน MCP</h3>
+                                <p class="project-summary">
+                                    ทดลองเชื่อมต่อ AI Agent เข้าสู่ Serial Console ของบอร์ด PYNQ-Z2 โดยตรงผ่าน Serial Port MCP พร้อมใช้ Serial Port Monitor ดักวิเคราะห์การเช็ก Interrupt ของ VDMA และการเขียนโค้ด C เรนเดอร์แอนิเมชัน 60 FPS ออกจอ HDMI
+                                </p>
+                                <div class="project-tech-pills">
+                                    <span class="project-pill">Serial Port MCP</span>
+                                    <span class="project-pill">AI Agent</span>
+                                    <span class="project-pill">PYNQ-Z2</span>
+                                    <span class="project-pill">HDMI 60 FPS</span>
+                                </div>
+                                <span class="project-read-link">
+                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Project 3: ARIES PCI Board -->
+                    <div class="col-lg-4">
+                        <a class="project-card-modern" href="AriesBoard_ep4.html">
+                            <div class="project-img-holder">
+                                <img src="AriesBoard_ep2_files/image001.jpg" alt="ARIES FPGA PCI Board">
+                                <span class="project-category-badge"><i class="bi bi-pci-card me-1"></i> PCI Bus / Driver</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">การพัฒนาบอร์ด ARIES PCI และ Linux Kernel Driver</h3>
+                                <p class="project-summary">
+                                    บันทึกการทำงานกับบอร์ด FPGA PCI Card ที่ออกแบบขึ้นเอง ตั้งแต่โครงสร้างฮาร์ดแวร์ Memory Map, การติดต่อผ่าน PCI Bus ไปจนถึงการเขียน Linux Character Device Driver (.ko) เพื่อควบคุม Digital I/O, ADC และ DAC
+                                </p>
+                                <div class="project-tech-pills">
+                                    <span class="project-pill">PCI Bus</span>
+                                    <span class="project-pill">Linux Kernel</span>
+                                    <span class="project-pill">C Driver</span>
+                                    <span class="project-pill">Custom FPGA PCB</span>
+                                </div>
+                                <span class="project-read-link">
+                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- FPGA Fundamentals Course Curriculum Section (Separated from Articles) -->
         <section class="section-course" id="course">
             <div class="container">
@@ -391,103 +492,6 @@
                             <span class="course-start-btn">เริ่มเรียนบทนี้ <i class="bi bi-arrow-right"></i></span>
                         </div>
                     </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Featured Projects Section -->
-        <section class="section-projects" id="work">
-            <div class="container">
-                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4">
-                    <div>
-                        <span class="section-tag-pill"><i class="bi bi-award"></i> Featured Hardware Work</span>
-                        <h2 class="text-dark mt-2 mb-1" style="font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 800;">
-                            ผลงานเด่นและการทดลองจริง
-                        </h2>
-                        <p class="text-secondary mb-0">โครงงานวิศวกรรมฮาร์ดแวร์และแล็บบันทึกการพัฒนาจากบอร์ดจริง</p>
-                    </div>
-                    <div class="mt-3 mt-md-0">
-                        <a href="#articles" class="btn btn-outline-info btn-sm px-3">
-                            ดูบทความทั้งหมด (24 บทความ) <i class="bi bi-arrow-right ms-1"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="row g-4">
-                    <!-- Project 1: PYNQ-Z2 FM SDR Receiver -->
-                    <div class="col-lg-4">
-                        <a class="project-card-modern" href="pynq_z2_fm_receiver.html">
-                            <div class="project-img-holder">
-                                <img src="pynq_z2_fm_receiver_files/sdr_dma_timing_diagram.svg" alt="PYNQ-Z2 FM SDR Receiver DMA Pipeline">
-                                <span class="project-category-badge"><i class="bi bi-broadcast me-1"></i> SDR / DSP / Linux</span>
-                            </div>
-                            <div class="project-body">
-                                <h3 class="project-title">PYNQ-Z2 FM SDR Receiver: วิทยุ FM Real-time Audio + Spectrum</h3>
-                                <p class="project-summary">
-                                    สร้างเครื่องรับวิทยุ FM บนบอร์ด PYNQ-Z2 เต็มระบบ ตั้งแต่รับสัญญาณ RTL-SDR ผ่าน USB, พัฒนา Kernel Driver (sdr_dma) ยิง DMA เข้า FPGA DSP Pipeline ออกหูฟัง ADAU1761 แบบ Real-time พร้อมจอ Spectrum &amp; Waterfall 60 FPS ผ่าน HDMI
-                                </p>
-                                <div class="project-tech-pills">
-                                    <span class="project-pill">RTL-SDR</span>
-                                    <span class="project-pill">AXI DMA Driver</span>
-                                    <span class="project-pill">FPGA DSP</span>
-                                    <span class="project-pill">HDMI Framebuffer</span>
-                                </div>
-                                <span class="project-read-link">
-                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
-                                </span>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- Project 2: AI Debug with SPM -->
-                    <div class="col-lg-4">
-                        <a class="project-card-modern" href="AI_debug_with_SPM.html">
-                            <div class="project-img-holder">
-                                <img src="AI_debug_with_SPM_files/image06.jpg" alt="AI Agent Debugging PYNQ-Z2 via Serial Port MCP and SPM">
-                                <span class="project-category-badge"><i class="bi bi-robot me-1"></i> AI Agent / Debug</span>
-                            </div>
-                            <div class="project-body">
-                                <h3 class="project-title">AI Debug with SPM: ดีบักฮาร์ดแวร์ PYNQ-Z2 ด้วย AI Agent ผ่าน MCP</h3>
-                                <p class="project-summary">
-                                    ทดลองเชื่อมต่อ AI Agent เข้าสู่ Serial Console ของบอร์ด PYNQ-Z2 โดยตรงผ่าน Serial Port MCP พร้อมใช้ Serial Port Monitor ดักวิเคราะห์การเช็ก Interrupt ของ VDMA และการเขียนโค้ด C เรนเดอร์แอนิเมชัน 60 FPS ออกจอ HDMI
-                                </p>
-                                <div class="project-tech-pills">
-                                    <span class="project-pill">Serial Port MCP</span>
-                                    <span class="project-pill">AI Agent</span>
-                                    <span class="project-pill">PYNQ-Z2</span>
-                                    <span class="project-pill">HDMI 60 FPS</span>
-                                </div>
-                                <span class="project-read-link">
-                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
-                                </span>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- Project 3: ARIES PCI Board -->
-                    <div class="col-lg-4">
-                        <a class="project-card-modern" href="AriesBoard_ep4.html">
-                            <div class="project-img-holder">
-                                <img src="AriesBoard_ep2_files/image001.jpg" alt="ARIES FPGA PCI Board">
-                                <span class="project-category-badge"><i class="bi bi-pci-card me-1"></i> PCI Bus / Driver</span>
-                            </div>
-                            <div class="project-body">
-                                <h3 class="project-title">การพัฒนาบอร์ด ARIES PCI และ Linux Kernel Driver</h3>
-                                <p class="project-summary">
-                                    บันทึกการทำงานกับบอร์ด FPGA PCI Card ที่ออกแบบขึ้นเอง ตั้งแต่โครงสร้างฮาร์ดแวร์ Memory Map, การติดต่อผ่าน PCI Bus ไปจนถึงการเขียน Linux Character Device Driver (.ko) เพื่อควบคุม Digital I/O, ADC และ DAC
-                                </p>
-                                <div class="project-tech-pills">
-                                    <span class="project-pill">PCI Bus</span>
-                                    <span class="project-pill">Linux Kernel</span>
-                                    <span class="project-pill">C Driver</span>
-                                    <span class="project-pill">Custom FPGA PCB</span>
-                                </div>
-                                <span class="project-read-link">
-                                    อ่านบันทึกวิศวกรรม <i class="bi bi-arrow-right"></i>
-                                </span>
-                            </div>
-                        </a>
-                    </div>
                 </div>
             </div>
         </section>
@@ -876,6 +880,75 @@
             </div>
         </section>
 
+        <!-- Recommended FPGA Learning Websites Section -->
+        <section class="section-resources" id="resources">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4">
+                    <div>
+                        <span class="section-tag-pill"><i class="bi bi-bookmark-star-fill"></i> Recommended FPGA Resources</span>
+                        <h2 class="text-dark mt-2 mb-1" style="font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight: 800;">
+                            แนะนำเว็บไซต์สำหรับความรู้ FPGA
+                        </h2>
+                        <p class="text-secondary mb-0">แหล่งเรียนรู้ภายนอกที่คัดสรรมาสำหรับผู้เริ่มต้นศึกษาเครื่องมือพัฒนาและภาษาฮาร์ดแวร์ FPGA</p>
+                    </div>
+                </div>
+
+                <div class="resources-grid-modern">
+                    <!-- Resource 1: Design Gateway - ALINX AX7010 (AMD Tools) -->
+                    <a class="resource-card-modern" href="https://design-gateway.gitbook.io/design-gateway/alinx-ax7010" target="_blank" rel="noopener noreferrer">
+                        <div class="resource-img-holder">
+                            <img src="https://design-gateway.gitbook.io/design-gateway/~gitbook/image?url=https%3A%2F%2F2732883105-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FbTHNUZrYp5kzdBq1QIwX%252Fuploads%252FeCnphJ1aMcsJa0MPf1bB%252F0.png%3Falt%3Dmedia&amp;width=768&amp;dpr=1&amp;quality=100&amp;sign=5c1398d61fc82eb355c25d07949ea8fe&amp;sv=3" alt="Design Gateway ALINX AX7010 AMD Xilinx FPGA Tools Guide" loading="lazy" onerror="this.onerror=null;this.src='img/resource-design-gateway.svg';">
+                        </div>
+                        <div class="resource-card-body">
+                            <div class="resource-card-header">
+                                <span class="resource-topic-pill"><i class="bi bi-tools"></i> AMD / Xilinx Tools</span>
+                                <span class="resource-ext-badge"><i class="bi bi-box-arrow-up-right"></i> เว็บภายนอก</span>
+                            </div>
+                            <h3 class="resource-card-title">Design Gateway — ALINX AX7010</h3>
+                            <div class="resource-card-domain">design-gateway.gitbook.io/design-gateway/alinx-ax7010</div>
+                            <p class="resource-card-desc">
+                                เว็บไซต์สำหรับศึกษาพื้นฐานการใช้งานเครื่องมือพัฒนา (Tools) ของ AMD / Xilinx ตั้งแต่เริ่มต้น พร้อมขั้นตอนและตัวอย่างการทำโปรเจกต์บนบอร์ด ALINX AX7010
+                            </p>
+                            <div class="resource-card-footer">
+                                <div class="project-tech-pills mb-0">
+                                    <span class="project-pill">AMD Tools</span>
+                                    <span class="project-pill">Vivado / Vitis</span>
+                                    <span class="project-pill">ALINX AX7010</span>
+                                </div>
+                                <span class="resource-visit-btn">เยี่ยมชมเว็บ <i class="bi bi-arrow-up-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Resource 2: For FPGA Design (Basic VHDL) -->
+                    <a class="resource-card-modern" href="https://forfpgadesign.wordpress.com/" target="_blank" rel="noopener noreferrer">
+                        <div class="resource-img-holder">
+                            <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fforfpgadesign.wordpress.com%2F?w=800&amp;h=450" alt="For FPGA Design Basic VHDL Programming Guide" loading="lazy" onerror="this.onerror=null;this.src='img/resource-forfpgadesign.svg';">
+                        </div>
+                        <div class="resource-card-body">
+                            <div class="resource-card-header">
+                                <span class="resource-topic-pill"><i class="bi bi-code-slash"></i> VHDL Programming</span>
+                                <span class="resource-ext-badge"><i class="bi bi-box-arrow-up-right"></i> เว็บภายนอก</span>
+                            </div>
+                            <h3 class="resource-card-title">For FPGA Design — พื้นฐานการเขียน VHDL</h3>
+                            <div class="resource-card-domain">forfpgadesign.wordpress.com</div>
+                            <p class="resource-card-desc">
+                                เว็บไซต์สำหรับศึกษาพื้นฐานการเขียนภาษา VHDL เพื่อการออกแบบวงจรดิจิทัลและ FPGA เรียนรู้โครงสร้างภาษาและแนวคิดการเขียนโค้ดฮาร์ดแวร์อย่างเป็นระบบ
+                            </p>
+                            <div class="resource-card-footer">
+                                <div class="project-tech-pills mb-0">
+                                    <span class="project-pill">VHDL</span>
+                                    <span class="project-pill">RTL Design</span>
+                                    <span class="project-pill">FPGA Basics</span>
+                                </div>
+                                <span class="resource-visit-btn">เยี่ยมชมเว็บ <i class="bi bi-arrow-up-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <!-- FAQ & About FPGA Thailand Section (Optimized for Google & AI Search Engines) -->
         <section class="py-5" id="about-faq" style="border-top: 1px solid #e2e8f0; background: #ffffff;">
             <div class="container py-3">
@@ -981,9 +1054,10 @@
                     <span>© 2026 FPGATHAILAND by Wichayen. Digital Logic, FPGA SoC, and Hardware Validation Engineering.</span>
                 </div>
                 <div class="col-md-6 text-center text-md-end">
-                    <a href="#course" class="me-3">คอร์สเรียน</a>
                     <a href="#work" class="me-3">ผลงาน</a>
+                    <a href="#course" class="me-3">คอร์สเรียน</a>
                     <a href="#articles" class="me-3">บทความ</a>
+                    <a href="#resources" class="me-3">เว็บแนะนำ</a>
                     <a href="#contact" class="me-3">ติดต่อ</a>
                     <a href="index_en.html">English Version</a>
                 </div>
